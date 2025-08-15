@@ -1,3 +1,6 @@
+ThreadPool is a single-run DAG executor with a minimal work–stealing runtime underneath.
+It’s intentionally not a general-purpose task arena like TBB — instead, it’s designed for predictable, bounded, and explicit graph execution.
+
 ### Architecture
 
 How it works:
